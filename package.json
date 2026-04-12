@@ -1,0 +1,35 @@
+{
+  "name": "tree-sitter-masm",
+  "version": "0.1.0",
+  "description": "Miden Assembly (MASM) grammar for tree-sitter",
+  "repository": "https://github.com/metacraft-labs/tree-sitter-masm",
+  "license": "MIT",
+  "main": "bindings/node",
+  "files": [
+    "grammar.js",
+    "binding.gyp",
+    "src/**",
+    "bindings/**",
+    "queries/**"
+  ],
+  "scripts": {
+    "generate": "tree-sitter generate",
+    "test": "tree-sitter test",
+    "build": "node-gyp rebuild"
+  },
+  "dependencies": {
+    "nan": "^2.17.0",
+    "tree-sitter": "^0.25.0"
+  },
+  "devDependencies": {
+    "tree-sitter-cli": "^0.25.0"
+  },
+  "tree-sitter": [
+    {
+      "scope": "source.masm",
+      "file-types": [
+        "masm"
+      ]
+    }
+  ]
+}

@@ -14,6 +14,12 @@ fn main() {
 
     build.compile("tree-sitter-masm");
 
-    println!("cargo:rerun-if-changed={}", src_dir.join("../grammar.js").display());
-    println!("cargo:rerun-if-changed={}", src_dir.join("parser.c").display());
+    println!(
+        "cargo:rerun-if-changed={}",
+        src_dir.join("../grammar.js").display()
+    );
+    println!(
+        "cargo:rerun-if-changed={}",
+        src_dir.join("parser.c").display()
+    );
 }
